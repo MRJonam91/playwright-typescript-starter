@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="it">
+  <meta charset="utf-8">
+  <title>Libreria demo</title>
+  <main>
+    <h1>Libreria demo</h1>
+    <h2>Quaderno di test</h2>
+    <button type="button">Aggiungi al carrello</button>
+    <p role="status">Articoli nel carrello: 0</p>
+  </main>
+  <script>
+    let quantity = 0;
+    document.querySelector('button').addEventListener('click', () => {
+      quantity += 1;
+      document.querySelector('[role="status"]').textContent = `Articoli nel carrello: ${quantity}`;
+    });
+  </script>
+</html>
